@@ -1,0 +1,28 @@
+{
+  "itemGroup.nightterror": "Night Terror",
+
+  "entity.nightterror.stalker": "Сталкер",
+  "item.nightterror.stalker_spawn_egg": "Яйцо призыва Сталкера",
+  "item.nightterror.shadow_essence": "Эссенция теней",
+  "item.nightterror.stalker_fang": "Клык Сталкера",
+  "item.nightterror.old_journal": "Старый дневник",
+  "item.nightterror.shadow_helmet": "Теневой шлем",
+  "item.nightterror.shadow_chestplate": "Теневой нагрудник",
+  "item.nightterror.shadow_leggings": "Теневые поножи",
+  "item.nightterror.shadow_boots": "Теневые ботинки",
+
+  "story.nightterror.intro_title": "NIGHT TERROR",
+  "story.nightterror.intro_subtitle": "Не оглядывайся.",
+  "story.nightterror.intro_hint": "Говорят, в этих краях стоит заброшенная хижина. Там остался чей-то дневник...",
+  "story.nightterror.cabin_enter": "Дверь за тобой захлопнулась.",
+  "story.nightterror.finale_title": "Он уже здесь",
+  "story.nightterror.finale_subtitle": "Смотри на него. Не отводи глаз.",
+
+  "journal.nightterror.header": "[Страница %s из %s]",
+  "journal.nightterror.page_0": "День 1. Мы нашли эту хижину на закате. Внутри сыро, но стены крепкие. Решили переночевать.",
+  "journal.nightterror.page_1": "День 2. Ночью кто-то ходил вокруг дома. Утром на земле были следы, но шагов мы не слышали.",
+  "journal.nightterror.page_2": "День 3. Я понял правило: оно стоит, пока на него смотришь. Стоит отвернуться, и оно ближе. Не моргай.",
+  "journal.nightterror.page_3": "День 4. Факелы его не пугают, оно просто ждёт, пока они догорят. Клык, который я срубил, замедляет его. Берегу.",
+  "journal.nightterror.page_4": "День 5. Эссенция теней ложится в броню. От страха она не спасёт, а от когтей спасёт. Собери всё, что осталось.",
+  "journal.nightterror.page_5": "День 6. Оно стоит у меня за спиной. Я чувствую. Если ты читаешь это, не оборачивайся... нет, оборачивайся. И не отводи глаз."
+}
